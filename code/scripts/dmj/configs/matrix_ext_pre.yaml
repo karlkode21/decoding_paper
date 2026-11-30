@@ -1,0 +1,177 @@
+# ============================================================
+# POST HOC EXTENSION of the frozen journal-v1 protocol -- NOT pre-specified.
+# Added 2026-11-13 after the pre-specified analysis: the rationale-first (pre-thinking)
+# template is the only regime where self-consistency is not structurally tied to the
+# greedy label (Proposition 2), and journal-v1 covers it with one condition
+# (Mistral / SR / pre). This file adds the other eight pre-thinking cells of the 3x3
+# grid, 5 seeds each (40 units, roughly 35-45 GPU-hours on the Quadro RTX 8000).
+# Everything except `protocol_version` and `phases` is identical to matrix.yaml.
+# Results land in the same adapters/results roots under conditions ending in "__pre",
+# so they never overwrite a journal-v1 unit. Report them as exploratory.
+# Run:  python -m dmj.run_matrix --matrix scripts/dmj/configs/matrix_ext_pre.yaml --phases 7
+#       (03_run_matrix.sh has no MATRIX override; call the module directly, inside the venv)
+# ============================================================
+protocol_version: journal-v1-ext-pre
+hypotheses:
+  h1_min_acc_gain_pp: 1.5
+  h1_requires_faith_drop: true
+  h2_min_ratio: 1.25
+  h3_min_front_points: 3
+  alpha: 0.05
+  power: 0.8
+  bootstrap_resamples: 1000
+backbones:
+  mistral7b:
+    hf_id: mistralai/Mistral-7B-Instruct-v0.3
+    dtype: auto
+    gen_rows_per_batch: 192
+  llama31_8b:
+    hf_id: meta-llama/Llama-3.1-8B-Instruct
+    dtype: auto
+    gen_rows_per_batch: 192
+  qwen25_7b:
+    hf_id: Qwen/Qwen2.5-7B-Instruct
+    dtype: auto
+    gen_rows_per_batch: 192
+  qwen25_14b:
+    hf_id: Qwen/Qwen2.5-14B-Instruct
+    dtype: auto
+    gen_rows_per_batch: 96
+    train_overrides:
+      per_device_batch_size: 4
+      grad_accum: 4
+datasets:
+  sr_en:
+    max_train: null
+    max_test: null
+  pubhealth:
+    max_train: 5612
+    max_test: null
+    max_rationale_words: 60
+  esnli:
+    max_train: 5612
+    max_test: 2182
+  sr_en_imb:
+    max_train: null
+    max_test: null
+training:
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+  learning_rate: 0.0002
+  num_epochs: 3
+  per_device_batch_size: 8
+  grad_accum: 2
+  warmup_ratio: 0.03
+  lr_scheduler: cosine
+  weight_decay: 0.0
+  max_prompt_tokens: 320
+  max_target_tokens: 160
+  val_fraction: 0.05
+  eval_steps: 100
+  gradient_checkpointing: true
+  append_eos: true
+decoding:
+  max_new_tokens: 128
+  temperature: 0.7
+  top_p: 0.9
+  top_k: 0
+  sc_max_n: 20
+  sc_curve_n:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 7
+  - 10
+  - 15
+  - 20
+  prior_beta: 1.0
+  latency_probe_n: 32
+  strategies:
+  - greedy
+  - beam4
+  - beam8
+  - nucleus
+  - sc_n5
+  - sc_n10
+  - sc_n20
+  - prior_subtract
+  - constrained
+  - constrained_prior
+evaluation:
+  nli_model: MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli
+  bertscore_model: roberta-large
+  keyword_top_k: 30
+seeds:
+  original_cell:
+  - 42
+  - 123
+  - 456
+  - 789
+  - 1011
+  - 2024
+  - 3141
+  - 5678
+  - 8888
+  - 9999
+  - 1234
+  - 4321
+  new_cells:
+  - 42
+  - 123
+  - 456
+  - 789
+  - 1011
+phases:
+- id: 7
+  priority: P3
+  name: 'POST HOC extension (not pre-specified): rationale-first template across the 3x3 grid'
+  cells:
+  - backbone: mistral7b
+    dataset: pubhealth
+    template: pre
+    seeds: new_cells
+  - backbone: mistral7b
+    dataset: esnli
+    template: pre
+    seeds: new_cells
+  - backbone: llama31_8b
+    dataset: sr_en
+    template: pre
+    seeds: new_cells
+  - backbone: llama31_8b
+    dataset: pubhealth
+    template: pre
+    seeds: new_cells
+  - backbone: llama31_8b
+    dataset: esnli
+    template: pre
+    seeds: new_cells
+  - backbone: qwen25_7b
+    dataset: sr_en
+    template: pre
+    seeds: new_cells
+  - backbone: qwen25_7b
+    dataset: pubhealth
+    template: pre
+    seeds: new_cells
+  - backbone: qwen25_7b
+    dataset: esnli
+    template: pre
+    seeds: new_cells
+human_eval:
+  n_items: 200
+  phases:
+  - 1
+  - 2
+  - 3
+  - 4
+  seed: 42
+  sampling_seed: 2026

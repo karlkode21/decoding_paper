@@ -1,0 +1,20 @@
+{
+ "esnli": {
+  "nli_positive": 231873,
+  "nli_negative": 421199,
+  "nli_positive_share": 0.35504967293039663,
+  "strata": 300
+ },
+ "pubhealth": {
+  "nli_positive": 42023,
+  "nli_negative": 325296,
+  "nli_positive_share": 0.11440464555332014,
+  "strata": 300
+ },
+ "sr_en": {
+  "nli_positive": 812394,
+  "nli_negative": 204094,
+  "nli_positive_share": 0.7992165180503853,
+  "strata": 470
+ }
+}

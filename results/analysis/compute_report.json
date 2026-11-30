@@ -1,0 +1,352 @@
+{
+ "total_gpu_hours": 108.53149861673515,
+ "gpu_hours_by_phase": {
+  "1": {
+   "train_h": 2.9413234559032655,
+   "decode_h": 4.206037011279,
+   "failed_h": 0.0
+  },
+  "2": {
+   "train_h": 2.375583825111389,
+   "decode_h": 3.191976580619812,
+   "failed_h": 0.0
+  },
+  "3": {
+   "train_h": 4.3029403728246685,
+   "decode_h": 9.338023037778006,
+   "failed_h": 0.0
+  },
+  "4": {
+   "train_h": 1.284521894653638,
+   "decode_h": 1.9252160878976186,
+   "failed_h": 0.0
+  },
+  "5": {
+   "train_h": 7.841049897140927,
+   "decode_h": 16.783293314708608,
+   "failed_h": 0.0
+  },
+  "6": {
+   "train_h": 4.6181055401431195,
+   "decode_h": 5.334807955357764,
+   "failed_h": 0.0
+  },
+  "unknown": {
+   "train_h": 14.659352697663838,
+   "decode_h": 29.729266945653496,
+   "failed_h": 0.0
+  }
+ },
+ "mean_hours_per_unit": {
+  "llama31_8b/decode": {
+   "n_units": 30,
+   "mean_h": 0.6945235408522464,
+   "max_h": 0.979680226246516
+  },
+  "llama31_8b/train": {
+   "n_units": 30,
+   "mean_h": 0.35795382420221966,
+   "max_h": 0.48359940621587966
+  },
+  "mistral7b/decode": {
+   "n_units": 42,
+   "mean_h": 0.6297531547811296,
+   "max_h": 1.100492692788442
+  },
+  "mistral7b/train": {
+   "n_units": 42,
+   "mean_h": 0.32949961144299733,
+   "max_h": 0.5076215056578318
+  },
+  "qwen25_14b/decode": {
+   "n_units": 5,
+   "mean_h": 0.7392017393244638,
+   "max_h": 0.7591217719846302
+  },
+  "qwen25_14b/train": {
+   "n_units": 5,
+   "mean_h": 0.7507611462937461,
+   "max_h": 0.8099263555473751
+  },
+  "qwen25_7b/decode": {
+   "n_units": 30,
+   "mean_h": 0.6509091170099046,
+   "max_h": 0.9143966459565692
+  },
+  "qwen25_7b/train": {
+   "n_units": 30,
+   "mean_h": 0.32304911817665455,
+   "max_h": 0.42288509243064454
+  }
+ },
+ "fp16_health": {},
+ "dtype_verdict": {
+  "llama31_8b": "float16",
+  "mistral7b": "float16",
+  "qwen25_7b": "float16"
+ },
+ "dtypes_seen_in_results": {
+  "mistral7b": [
+   "float16"
+  ],
+  "llama31_8b": [
+   "float16"
+  ],
+  "qwen25_7b": [
+   "float16"
+  ],
+  "qwen25_14b": [
+   "float16"
+  ]
+ },
+ "peak_gpu_mem_gib_by_backbone": {
+  "mistral7b": 19.76158905029297,
+  "llama31_8b": 21.092265129089355,
+  "qwen25_7b": 17.66858720779419,
+  "qwen25_14b": 29.104918956756592
+ },
+ "peak_gpu_mem_gib_by_backbone_strategy": {
+  "llama31_8b/beam4": {
+   "n": 30,
+   "max_gib": 21.092265129089355,
+   "mean_gib": 19.18123976389567
+  },
+  "llama31_8b/beam8": {
+   "n": 30,
+   "max_gib": 21.09222984313965,
+   "mean_gib": 19.367583990097046
+  },
+  "llama31_8b/constrained": {
+   "n": 30,
+   "max_gib": 20.576326847076416,
+   "mean_gib": 18.836077451705933
+  },
+  "llama31_8b/constrained_prior": {
+   "n": 30,
+   "max_gib": 20.576326847076416,
+   "mean_gib": 18.836077451705933
+  },
+  "llama31_8b/greedy": {
+   "n": 30,
+   "max_gib": 20.576326847076416,
+   "mean_gib": 18.836077451705933
+  },
+  "llama31_8b/nucleus": {
+   "n": 30,
+   "max_gib": 20.523991107940674,
+   "mean_gib": 19.124764696756998
+  },
+  "llama31_8b/prior_subtract": {
+   "n": 30,
+   "max_gib": 20.576326847076416,
+   "mean_gib": 18.836077451705933
+  },
+  "llama31_8b/sc_n10": {
+   "n": 30,
+   "max_gib": 20.523991107940674,
+   "mean_gib": 19.124764696756998
+  },
+  "llama31_8b/sc_n20": {
+   "n": 30,
+   "max_gib": 20.523991107940674,
+   "mean_gib": 19.124764696756998
+  },
+  "llama31_8b/sc_n5": {
+   "n": 30,
+   "max_gib": 20.523991107940674,
+   "mean_gib": 19.124764696756998
+  },
+  "mistral7b/beam4": {
+   "n": 42,
+   "max_gib": 19.76158905029297,
+   "mean_gib": 17.52674186797369
+  },
+  "mistral7b/beam8": {
+   "n": 42,
+   "max_gib": 19.445011615753174,
+   "mean_gib": 17.552129336765834
+  },
+  "mistral7b/constrained": {
+   "n": 42,
+   "max_gib": 19.42020893096924,
+   "mean_gib": 17.414302190144856
+  },
+  "mistral7b/constrained_prior": {
+   "n": 42,
+   "max_gib": 19.42020893096924,
+   "mean_gib": 17.414302190144856
+  },
+  "mistral7b/greedy": {
+   "n": 42,
+   "max_gib": 19.42020893096924,
+   "mean_gib": 17.414302190144856
+  },
+  "mistral7b/nucleus": {
+   "n": 42,
+   "max_gib": 19.094683170318604,
+   "mean_gib": 17.25100250471206
+  },
+  "mistral7b/prior_subtract": {
+   "n": 42,
+   "max_gib": 19.42020893096924,
+   "mean_gib": 17.414302190144856
+  },
+  "mistral7b/sc_n10": {
+   "n": 42,
+   "max_gib": 19.094683170318604,
+   "mean_gib": 17.25100250471206
+  },
+  "mistral7b/sc_n20": {
+   "n": 42,
+   "max_gib": 19.094683170318604,
+   "mean_gib": 17.25100250471206
+  },
+  "mistral7b/sc_n5": {
+   "n": 42,
+   "max_gib": 19.094683170318604,
+   "mean_gib": 17.25100250471206
+  },
+  "qwen25_14b/beam4": {
+   "n": 5,
+   "max_gib": 28.983808994293213,
+   "mean_gib": 28.983808994293213
+  },
+  "qwen25_14b/beam8": {
+   "n": 5,
+   "max_gib": 28.98379945755005,
+   "mean_gib": 28.98379945755005
+  },
+  "qwen25_14b/constrained": {
+   "n": 5,
+   "max_gib": 28.983439922332764,
+   "mean_gib": 28.983439922332764
+  },
+  "qwen25_14b/constrained_prior": {
+   "n": 5,
+   "max_gib": 28.983439922332764,
+   "mean_gib": 28.983439922332764
+  },
+  "qwen25_14b/greedy": {
+   "n": 5,
+   "max_gib": 28.983439922332764,
+   "mean_gib": 28.983439922332764
+  },
+  "qwen25_14b/nucleus": {
+   "n": 5,
+   "max_gib": 29.104918956756592,
+   "mean_gib": 29.099058818817138
+  },
+  "qwen25_14b/prior_subtract": {
+   "n": 5,
+   "max_gib": 28.983439922332764,
+   "mean_gib": 28.983439922332764
+  },
+  "qwen25_14b/sc_n10": {
+   "n": 5,
+   "max_gib": 29.104918956756592,
+   "mean_gib": 29.099058818817138
+  },
+  "qwen25_14b/sc_n20": {
+   "n": 5,
+   "max_gib": 29.104918956756592,
+   "mean_gib": 29.099058818817138
+  },
+  "qwen25_14b/sc_n5": {
+   "n": 5,
+   "max_gib": 29.104918956756592,
+   "mean_gib": 29.099058818817138
+  },
+  "qwen25_7b/beam4": {
+   "n": 30,
+   "max_gib": 17.66858720779419,
+   "mean_gib": 17.00230247179667
+  },
+  "qwen25_7b/beam8": {
+   "n": 30,
+   "max_gib": 17.6685528755188,
+   "mean_gib": 17.002275037765504
+  },
+  "qwen25_7b/constrained": {
+   "n": 30,
+   "max_gib": 17.667688369750977,
+   "mean_gib": 16.986908435821533
+  },
+  "qwen25_7b/constrained_prior": {
+   "n": 30,
+   "max_gib": 17.667688369750977,
+   "mean_gib": 16.986908435821533
+  },
+  "qwen25_7b/greedy": {
+   "n": 30,
+   "max_gib": 17.667688369750977,
+   "mean_gib": 16.986908435821533
+  },
+  "qwen25_7b/nucleus": {
+   "n": 30,
+   "max_gib": 17.51640033721924,
+   "mean_gib": 16.977327744166057
+  },
+  "qwen25_7b/prior_subtract": {
+   "n": 30,
+   "max_gib": 17.667688369750977,
+   "mean_gib": 16.986908435821533
+  },
+  "qwen25_7b/sc_n10": {
+   "n": 30,
+   "max_gib": 17.51640033721924,
+   "mean_gib": 16.977327744166057
+  },
+  "qwen25_7b/sc_n20": {
+   "n": 30,
+   "max_gib": 17.51640033721924,
+   "mean_gib": 16.977327744166057
+  },
+  "qwen25_7b/sc_n5": {
+   "n": 30,
+   "max_gib": 17.51640033721924,
+   "mean_gib": 16.977327744166057
+  }
+ },
+ "timing_units_not_in_matrix": [
+  "llama31_8b__esnli__pre/seed_1011",
+  "llama31_8b__esnli__pre/seed_123",
+  "llama31_8b__esnli__pre/seed_42",
+  "llama31_8b__esnli__pre/seed_456",
+  "llama31_8b__esnli__pre/seed_789",
+  "llama31_8b__pubhealth__pre/seed_1011",
+  "llama31_8b__pubhealth__pre/seed_123",
+  "llama31_8b__pubhealth__pre/seed_42",
+  "llama31_8b__pubhealth__pre/seed_456",
+  "llama31_8b__pubhealth__pre/seed_789",
+  "llama31_8b__sr_en__pre/seed_1011",
+  "llama31_8b__sr_en__pre/seed_123",
+  "llama31_8b__sr_en__pre/seed_42",
+  "llama31_8b__sr_en__pre/seed_456",
+  "llama31_8b__sr_en__pre/seed_789",
+  "mistral7b__esnli__pre/seed_1011",
+  "mistral7b__esnli__pre/seed_123",
+  "mistral7b__esnli__pre/seed_42",
+  "mistral7b__esnli__pre/seed_456",
+  "mistral7b__esnli__pre/seed_789",
+  "mistral7b__pubhealth__pre/seed_1011",
+  "mistral7b__pubhealth__pre/seed_123",
+  "mistral7b__pubhealth__pre/seed_42",
+  "mistral7b__pubhealth__pre/seed_456",
+  "mistral7b__pubhealth__pre/seed_789",
+  "qwen25_7b__esnli__pre/seed_1011",
+  "qwen25_7b__esnli__pre/seed_123",
+  "qwen25_7b__esnli__pre/seed_42",
+  "qwen25_7b__esnli__pre/seed_456",
+  "qwen25_7b__esnli__pre/seed_789",
+  "qwen25_7b__pubhealth__pre/seed_1011",
+  "qwen25_7b__pubhealth__pre/seed_123",
+  "qwen25_7b__pubhealth__pre/seed_42",
+  "qwen25_7b__pubhealth__pre/seed_456",
+  "qwen25_7b__pubhealth__pre/seed_789",
+  "qwen25_7b__sr_en__pre/seed_1011",
+  "qwen25_7b__sr_en__pre/seed_123",
+  "qwen25_7b__sr_en__pre/seed_42",
+  "qwen25_7b__sr_en__pre/seed_456",
+  "qwen25_7b__sr_en__pre/seed_789"
+ ]
+}

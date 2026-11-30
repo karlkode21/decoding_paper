@@ -1,0 +1,16 @@
+item_id,task,kind,label,gold_label_of_input,expected_supports_label,comment
+P000,esnli,model,ENTAILMENT,ENTAILMENT,,model output: discuss; no fixed answer
+P001,pubhealth,label_swap,UNPROVEN,FALSE,0,label was swapped: rationale was written for a different label
+P002,sr_en,model,NEUTRAL,NEUTRAL,,model output: discuss; no fixed answer
+P003,sr_en,model,NEGATIVE,NEUTRAL,,model output: discuss; no fixed answer
+P004,pubhealth,model,FALSE,FALSE,,model output: discuss; no fixed answer
+P005,esnli,model,CONTRADICTION,CONTRADICTION,,model output: discuss; no fixed answer
+P006,pubhealth,model,MIXTURE,TRUE,,model output: discuss; no fixed answer
+P007,pubhealth,model,TRUE,TRUE,,model output: discuss; no fixed answer
+P008,pubhealth,model,TRUE,TRUE,,model output: discuss; no fixed answer
+P009,sr_en,model,POSITIVE,POSITIVE,,model output: discuss; no fixed answer
+P010,sr_en,model,NEUTRAL,POSITIVE,,model output: discuss; no fixed answer
+P011,esnli,label_swap,NEUTRAL,CONTRADICTION,0,label was swapped: rationale was written for a different label
+P012,sr_en,label_swap,POSITIVE,NEGATIVE,0,label was swapped: rationale was written for a different label
+P013,esnli,model,ENTAILMENT,ENTAILMENT,,model output: discuss; no fixed answer
+P014,esnli,model,NEUTRAL,NEUTRAL,,model output: discuss; no fixed answer
