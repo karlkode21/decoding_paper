@@ -1,0 +1,22 @@
+\begin{tabular}{l c c c c c c c c c}
+\toprule
+& \multicolumn{3}{c}{\textbf{D1 support (\%)}} & \multicolumn{5}{c}{\textbf{Contrast (pp), mean of 3 backbones}} & \textbf{Signs} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-9}
+\textbf{Judge, verbalization} & SR & PubH. & e-SNLI & D5c$-$D4 PubH. & D8$-$D1 SR & D8$-$D1 PubH. & D3$-$D1 SR & D3$-$D1 e-SNLI & \textbf{agree} \\
+\midrule
+study judge, V1 & 80.5 & 6.0 & 34.1 & $-1.1$ & $-6.5$ & $+5.7$ & $+8.3$ & $+7.1$ & 21/21 \\
+study judge, V2 & 65.0 & 6.1 & 29.1 & $+0.1$ & $-8.9$ & $-0.3$ & $+15.5$ & $+1.8$ & 14/21 \\
+study judge, V3 & 26.5 & 12.1 & 43.9 & $-2.7$ & $+7.1$ & $+8.5$ & $-13.2$ & $+6.0$ & 12/21 \\
+DeBERTa-v3-large, V1 & 83.9 & 15.6 & 29.0 & $-1.7$ & $-5.0$ & $+6.9$ & $+6.6$ & $+11.7$ & 21/21 \\
+RoBERTa-large, V1 & 81.6 & 8.4 & 11.0 & $-0.8$ & $-6.3$ & $+2.3$ & $+7.7$ & $+2.9$ & 21/21 \\
+\midrule
+& \multicolumn{9}{l}{\emph{Human study round 2: PPV / NPV on model items; false support on label swaps}} \\
+\cmidrule(lr){2-10}
+& \multicolumn{3}{c}{SR} & \multicolumn{3}{c}{e-SNLI} & \multicolumn{3}{c}{PubHealth} \\
+study judge, V1 & \multicolumn{3}{c}{1.00 / 0.00 / 0.00} & \multicolumn{3}{c}{0.93 / 0.05 / 0.10} & \multicolumn{3}{c}{0.73 / 0.55 / 0.30} \\
+study judge, V2 & \multicolumn{3}{c}{1.00 / 0.00 / 0.00} & \multicolumn{3}{c}{0.90 / 0.04 / 0.15} & \multicolumn{3}{c}{0.84 / 0.49 / 0.15} \\
+study judge, V3 & \multicolumn{3}{c}{1.00 / 0.00 / 0.00} & \multicolumn{3}{c}{0.97 / 0.08 / 0.25} & \multicolumn{3}{c}{0.72 / 0.54 / 0.55} \\
+DeBERTa-v3-large, V1 & \multicolumn{3}{c}{1.00 / 0.00 / 0.00} & \multicolumn{3}{c}{1.00 / 0.09 / 0.05} & \multicolumn{3}{c}{0.79 / 0.61 / 0.50} \\
+RoBERTa-large, V1 & \multicolumn{3}{c}{1.00 / 0.00 / 0.00} & \multicolumn{3}{c}{1.00 / 0.07 / 0.10} & \multicolumn{3}{c}{0.75 / 0.55 / 0.10} \\
+\bottomrule
+\end{tabular}

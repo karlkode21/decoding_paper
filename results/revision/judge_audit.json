@@ -1,0 +1,86 @@
+{
+ "sr_en": {
+  "n": 2182,
+  "gold_support": 0.42896425297891844,
+  "wrong_support": 0.04170485792850596,
+  "label_id_acc": 0.7199816681943172,
+  "per_label": {
+   "negative": {
+    "n": 701,
+    "gold_support": 0.4593437945791726,
+    "label_id_acc": 0.7945791726105563,
+    "support_of_this_label_on_other_gold": 0.0688723835246455
+   },
+   "neutral": {
+    "n": 957,
+    "gold_support": 0.4754440961337513,
+    "label_id_acc": 0.7189132706374086,
+    "support_of_this_label_on_other_gold": 0.04326530612244898
+   },
+   "positive": {
+    "n": 524,
+    "gold_support": 0.30343511450381677,
+    "label_id_acc": 0.6221374045801527,
+    "support_of_this_label_on_other_gold": 0.016284680337756333
+   }
+  }
+ },
+ "pubhealth": {
+  "n": 1231,
+  "gold_support": 0.07392363931762795,
+  "wrong_support": 0.06417546709991877,
+  "label_id_acc": 0.13403736799350122,
+  "per_label": {
+   "true": {
+    "n": 599,
+    "gold_support": 0.00667779632721202,
+    "label_id_acc": 0.01335559265442404,
+    "support_of_this_label_on_other_gold": 0.012658227848101266
+   },
+   "false": {
+    "n": 386,
+    "gold_support": 0.09067357512953368,
+    "label_id_acc": 0.11658031088082901,
+    "support_of_this_label_on_other_gold": 0.01301775147928994
+   },
+   "mixture": {
+    "n": 201,
+    "gold_support": 0.16417910447761194,
+    "label_id_acc": 0.4129353233830846,
+    "support_of_this_label_on_other_gold": 0.05339805825242718
+   },
+   "unproven": {
+    "n": 45,
+    "gold_support": 0.4222222222222222,
+    "label_id_acc": 0.6444444444444445,
+    "support_of_this_label_on_other_gold": 0.13743676222596965
+   }
+  }
+ },
+ "esnli": {
+  "n": 2182,
+  "gold_support": 0.346929422548121,
+  "wrong_support": 0.11342804766269478,
+  "label_id_acc": 0.6232813932172319,
+  "per_label": {
+   "entailment": {
+    "n": 748,
+    "gold_support": 0.03074866310160428,
+    "label_id_acc": 0.6737967914438503,
+    "support_of_this_label_on_other_gold": 0.005578800557880056
+   },
+   "neutral": {
+    "n": 715,
+    "gold_support": 0.3958041958041958,
+    "label_id_acc": 0.3034965034965035,
+    "support_of_this_label_on_other_gold": 0.017041581458759374
+   },
+   "contradiction": {
+    "n": 719,
+    "gold_support": 0.627260083449235,
+    "label_id_acc": 0.8887343532684284,
+    "support_of_this_label_on_other_gold": 0.3157894736842105
+   }
+  }
+ }
+}

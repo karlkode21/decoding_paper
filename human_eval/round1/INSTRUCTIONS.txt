@@ -1,0 +1,3 @@
+Annotate independently; do not discuss items until both sheets are complete.
+Q1 supports_label: does the rationale, on its own, give a reason for the shown label? (1 = yes, 0 = no). Q2 grounded: is the rationale consistent with the input text? (1/0)
+Leave 'note' for anything ambiguous. Do not open key.csv.

@@ -1,0 +1,29 @@
+\begin{tabular}{l l c cccccc}
+\toprule
+& & \textbf{First} & \multicolumn{6}{c}{\textbf{Change from first-match (pp)}} \\
+\cmidrule(lr){4-9}
+\textbf{Condition} & \textbf{Tmpl.} & \textbf{supp.\ (\%)} & last & random & MBR & shortest & longest & oracle$^\ast$ \\
+\midrule
+Mistral / SR & post & 74.3 & $-0.1$ & $+0.0$ & $+0.9$$^\dagger$ & $-5.2$$^\dagger$ & $+3.5$$^\dagger$ & $+19.5$ \\
+Llama / SR & post & 76.7 & $+0.2$ & $+0.2$ & $+0.5$ & $-4.2$$^\dagger$ & $+3.8$$^\dagger$ & $+18.5$ \\
+Qwen / SR & post & 77.8 & $+0.3$ & $+0.2$ & $+0.8$ & $-3.6$$^\dagger$ & $+4.3$$^\dagger$ & $+17.6$ \\
+Mistral / PubHealth & post & 6.8 & $+0.3$ & $-0.2$ & $-0.2$ & $-2.8$$^\dagger$ & $+3.9$$^\dagger$ & $+27.9$ \\
+Llama / PubHealth & post & 6.3 & $+0.1$ & $+0.3$ & $-0.3$ & $-3.3$$^\dagger$ & $+3.3$$^\dagger$ & $+30.3$ \\
+Qwen / PubHealth & post & 6.0 & $-0.2$ & $-0.1$ & $+0.5$ & $-1.8$ & $+3.2$$^\dagger$ & $+30.3$ \\
+Mistral / e-SNLI & post & 33.6 & $-0.3$ & $-0.4$ & $+2.5$$^\dagger$ & $-19.1$$^\dagger$ & $+17.1$$^\dagger$ & $+43.2$ \\
+Llama / e-SNLI & post & 33.1 & $+0.8$ & $-0.1$ & $+4.9$$^\dagger$ & $-18.9$$^\dagger$ & $+18.9$$^\dagger$ & $+43.0$ \\
+Qwen / e-SNLI & post & 33.0 & $-0.5$ & $-0.2$ & $+2.9$$^\dagger$ & $-18.2$$^\dagger$ & $+19.4$$^\dagger$ & $+43.1$ \\
+Qwen-14B / SR & post & 75.4 & $+0.7$ & $+0.6$ & $+1.3$$^\dagger$ & $-5.7$$^\dagger$ & $+4.1$$^\dagger$ & $+19.0$ \\
+Mistral / SR-imb & post & 82.1 & $-0.0$ & $-0.3$ & $+2.1$ & $-9.2$ & $+2.0$ & $+14.4$ \\
+\midrule
+Mistral / SR & pre & 79.3 & $-0.8$ & $-0.4$ & $+0.7$ & $-6.5$$^\dagger$ & $+0.5$ & $+15.4$ \\
+Llama / SR & pre & 80.7 & $+0.3$ & $+0.2$ & $+1.0$$^\dagger$ & $-5.5$$^\dagger$ & $+2.2$$^\dagger$ & $+15.2$ \\
+Qwen / SR & pre & 81.1 & $-0.4$ & $-0.1$ & $+0.7$ & $-5.6$$^\dagger$ & $+0.8$ & $+15.1$ \\
+Mistral / PubHealth & pre & 8.9 & $-0.1$ & $-0.0$ & $-0.2$ & $-4.4$$^\dagger$ & $+2.7$$^\dagger$ & $+26.7$ \\
+Llama / PubHealth & pre & 8.4 & $-0.2$ & $+0.3$ & $+0.0$ & $-5.0$$^\dagger$ & $+3.9$$^\dagger$ & $+28.8$ \\
+Qwen / PubHealth & pre & 9.4 & $-0.1$ & $+0.2$ & $+0.2$ & $-5.2$$^\dagger$ & $+3.8$$^\dagger$ & $+28.9$ \\
+Mistral / e-SNLI & pre & 34.0 & $-0.5$ & $+0.2$ & $+3.3$$^\dagger$ & $-19.5$$^\dagger$ & $+18.8$$^\dagger$ & $+42.7$ \\
+Llama / e-SNLI & pre & 34.2 & $-0.2$ & $+0.0$ & $+3.4$$^\dagger$ & $-19.1$$^\dagger$ & $+17.6$$^\dagger$ & $+43.7$ \\
+Qwen / e-SNLI & pre & 35.1 & $-0.4$ & $-0.3$ & $+3.4$$^\dagger$ & $-19.9$$^\dagger$ & $+19.2$$^\dagger$ & $+43.3$ \\
+\bottomrule
+\end{tabular}
